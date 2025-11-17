@@ -1,0 +1,18 @@
+#python environment
+.myvenv/
+__pycache__/
+*.pyc
+
+#IDE files
+.vscode/
+.idea/
+
+#large data files
+chroma_data/
+*.csv
+*.h5
+*.db
+
+#API keys and secrets
+.env
+

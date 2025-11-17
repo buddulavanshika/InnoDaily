@@ -1,0 +1,16 @@
+numpy
+pandas
+streamlit
+matplotlib
+scikit-learn
+seaborn
+langchain-openai
+langchain-chroma
+chromadb
+sentence-transformers
+feedparser
+evaluate
+python-dotenv
+requests
+torch
+langchain-community
