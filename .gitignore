@@ -17,3 +17,25 @@ chroma_data/
 #API keys and secrets
 .env
 
+#Python package files
+*.pkl
+*.pickle
+*.egg-info/
+dist/
+build/
+
+#Log files
+*.log
+
+#macOS files
+.DS_Store
+
+#Streamlit
+.streamlit/
+
+#Generated outputs
+output/
+results/
+
+#Temporary files
+*.tmp

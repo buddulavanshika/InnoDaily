@@ -14,3 +14,8 @@ python-dotenv
 requests
 torch
 langchain-community
+schedule
+transformers
+rouge-score
+nltk
+absl-py
